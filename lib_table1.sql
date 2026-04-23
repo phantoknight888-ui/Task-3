@@ -1,0 +1,1 @@
+SELECT * FROM lib_test322.lib;
